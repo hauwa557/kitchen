@@ -1,0 +1,223 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif
+}
+nav{
+    background: lightgrey;
+}
+nav ul{
+    display: flex;
+}
+nav ul li{
+    list-style: none;
+    padding: 14px 16px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+nav ul li:hover{
+    background: white;
+}
+header{
+    height: 400px;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(./kitchen/img/pizza.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+header h1{
+    text-align: center;
+}
+header a{
+    text-decoration:none;
+    color: white;
+    border: 1px solid white;
+    padding: 6px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+header a:hover{
+    background: coral;
+}
+section{
+    height: 300px;
+    padding: 50px;
+}
+section p{
+    margin-bottom: 30px;
+    text-align:justify; 
+    color:#808080;
+    margin-bottom: 10px;
+}
+section h2{
+    margin-bottom: 30px;
+}
+.column {
+    margin-bottom: 20px;
+    display: flex;
+}
+.column .col1{
+    height: 300px;
+    width: 33.3%;
+    background: url(./kitchen/img/pizza.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+.column .col2{
+    height: 300px;
+    width: 33.3%;
+    background: url(./kitchen/img/spagetti.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.column .col3{
+    height: 300px;
+    width: 33.3%;
+    background: url(./kitchen/img/burger.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    }
+.column .col4{
+    height: 300px;
+    width: 33.3%;
+    background: url(./kitchen/img/macoroni.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+.section2{
+    height: 200px;
+    padding: 20px;
+}
+.section2 p{
+    color:#808080;
+    margin-bottom: 15px;
+    text-align: justify;
+    line-height: 1.4;
+}
+.section2 h1{
+    margin-bottom: 15px;
+    text-align: justify;
+}
+.section3 {
+    margin-bottom: 20px;
+    display: flex;
+}
+.section3 .sect1{
+    height: 300px;
+    width: 33%;
+    background: url(./kitchen/img/drink1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+.section3 .sect2{
+    height: 300px;
+    width: 33%;
+    background: url(./kitchen/img/drink2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.section3 .sect3{
+    height: 300px;
+    width: 33%;
+    background: url(./kitchen/img/drink1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    }
+.section3 .sect4{
+    height: 300px;
+    width: 33%;
+    background: url(./kitchen/img/drink2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+.wrapper{
+    padding: 40px;
+}
+.wrapper h1{
+    margin-bottom: 20px;
+}
+.wrapper h2{
+    margin-bottom: 10px;
+}
+.wrapper p{
+    margin-bottom: 20px;
+    text-align: justify;
+}
+.wrapper p2{
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+
+
+/* Responsive code - Mobile responsive */
+@media screen and (max-width:600px){
+    nav ul{
+        flex-direction: column;
+    }
+    .column{
+        flex-direction: column;
+        margin-top: 250px;
+    }
+    .column .col1{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .column .col2{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .column .col3{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .column .col4{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .section3{
+        flex-direction: column;
+    }
+    .section3 .sect1{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .section3 .sect2{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .section3 .sect3{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .section3 .sect4{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
